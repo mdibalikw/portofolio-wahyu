@@ -207,6 +207,17 @@ const projects = [
     icon: 'dashboard'
   },
   {
+    title: 'Pembuatan Website Company Profile',
+    description: 'Merancang dan mengembangkan website company profile yang modern, responsif, dan SEO-friendly untuk membangun citra profesional perusahaan. Dilengkapi halaman profil, katalog layanan/produk, galeri portofolio, serta integrasi formulir kontak dan WhatsApp.',
+    tags: ['Vue.js', 'Tailwind CSS', 'Responsive UI', 'SEO'],
+    accent: 'linear-gradient(180deg, #6366f1, transparent)',
+    iconColor: '#6366f1',
+    tagBorder: 'rgba(99, 102, 241, 0.25)',
+    tagColor: '#6366f1',
+    dots: ['#6366f1', '#0ea5e9', '#10b981', '#f59e0b'],
+    icon: 'code'
+  },
+  {
     title: 'Dashboard Pelaporan Real-Time M-Files (MFWS)',
     description: 'Mesin dashboard pelaporan berbasis konfigurasi real-time yang terhubung langsung ke REST API M-Files Web Service (MFWS). Menampilkan visualisasi data vault menggunakan grafik interaktif modern, dengan penelusuran metadata rekursif paralel (Promise-based), caching in-memory, dan pencegahan token storm.',
     tags: ['Node.js', 'Vue 3', 'Tailwind CSS', 'M-Files API', 'Express'],
