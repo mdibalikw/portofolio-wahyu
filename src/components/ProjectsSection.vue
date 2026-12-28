@@ -195,6 +195,42 @@ const projects = [
     icon: 'helpdesk'
   },
   {
+    title: 'ZApps Studio — Web & Business Apps',
+    description: 'Platform layanan pembuatan website company profile dan aplikasi bisnis siap pakai (POS Retail, POS FnB, POS Apotek, Absensi GPS, hingga sistem custom). Dilengkapi katalog paket harga, galeri portofolio interaktif dengan pagination, dan konsultasi WhatsApp.',
+    link: 'https://compro.mwahyu.my.id/',
+    tags: ['Vue.js', 'Tailwind CSS', 'Vite', 'CI/CD'],
+    accent: 'linear-gradient(180deg, #6366f1, transparent)',
+    iconColor: '#6366f1',
+    tagBorder: 'rgba(99, 102, 241, 0.25)',
+    tagColor: '#6366f1',
+    dots: ['#6366f1', '#0ea5e9', '#10b981', '#f59e0b'],
+    icon: 'code'
+  },
+  {
+    title: 'ZApps POS FnB (Restoran, Cafe & Kedai)',
+    description: 'Aplikasi kasir khusus kuliner: manajemen meja & Open Bill, varian & topping, Kitchen Display System (KDS) real-time, kode voucher promo & diskon manual, manajemen user multi-role, audit log aktivitas, serta cetak struk thermal 80mm (ESC/POS).',
+    link: 'https://fnb.mwahyu.my.id/',
+    tags: ['Vue 3', 'Laravel', 'MySQL', 'ESC/POS 80mm'],
+    accent: 'linear-gradient(180deg, #f59e0b, transparent)',
+    iconColor: '#f59e0b',
+    tagBorder: 'rgba(245, 158, 11, 0.25)',
+    tagColor: '#f59e0b',
+    dots: ['#f59e0b', '#3b82f6', '#10b981', '#8b5cf6'],
+    icon: 'dashboard'
+  },
+  {
+    title: 'Serasi Wedding & Catering — Landing Page',
+    description: 'Template website company profile elegan untuk vendor wedding organizer & catering. Dilengkapi katalog paket All-In & prasmanan, kalkulator simulasi budget otomatis, katalog menu, galeri lightbox, FAQ, dan form cek tanggal acara ke WhatsApp.',
+    link: 'https://wedding.mwahyu.my.id/',
+    tags: ['HTML5', 'Tailwind CSS', 'JavaScript', 'UI/UX'],
+    accent: 'linear-gradient(180deg, #d4af6a, transparent)',
+    iconColor: '#d4af6a',
+    tagBorder: 'rgba(212, 175, 106, 0.3)',
+    tagColor: '#d4af6a',
+    dots: ['#d4af6a', '#10b981', '#f59e0b'],
+    icon: 'book'
+  },
+  {
     title: 'ZApps POS Demo',
     description: 'Aplikasi Point of Sales (POS) komprehensif dengan fitur kasir lengkap: scan barcode produk, penyesuaian mode harga (normal/grosir/pack), kontrol keranjang belanja, metode bayar (Tunai & QRIS), hingga pengiriman struk via WhatsApp dan cetak (HTML/PDF).',
     link: 'https://zappspos.mwahyu.my.id/',
